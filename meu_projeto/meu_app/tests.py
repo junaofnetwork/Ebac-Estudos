@@ -1,3 +1,11 @@
 from django.test import TestCase
 
-# Create your tests here.
+class MeuAppTests(TestCase):
+    def test_exemplo(self):
+        print("Iniciando testes...")
+        self.assertEqual(1 + 1, 2)
+
+
+
+
+TestCase()
